@@ -3,373 +3,339 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shelvi Chaddah — Portfolio</title>
-<meta name="description" content="Shelvi Chaddah — Rutgers Business School BAIT student. Business analytics, finance, and information technology.">
+<title>Shelvi Chaddah — Business Analytics &amp; Information Technology</title>
+<meta name="description" content="I'm Shelvi Chaddah, a Rutgers Business School BAIT student working across business analytics, finance, and information technology.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Shelvi Chaddah — Portfolio">
+<meta property="og:description" content="Business Analytics &amp; Information Technology at Rutgers Business School. Class of 2027.">
+<meta property="og:type" content="profile">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#15212e;
-    --ink-soft:#48566a;
-    --muted:#71808f;
-    --navy:#173a63;
-    --blue:#1f5fa6;
-    --blue-soft:#eaf1f9;
-    --accent:#b8893f;
-    --bg:#ffffff;
-    --bg-alt:#f6f8fb;
-    --bg-tint:#fbfcfe;
-    --line:#e6ebf1;
-    --line-soft:#eef2f6;
-    --shadow:0 18px 44px rgba(23,58,99,.10);
-    --shadow-sm:0 6px 18px rgba(23,58,99,.06);
-    --radius:16px;
-    --maxw:1120px;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
-    color:var(--ink);background:var(--bg);line-height:1.65;
-    -webkit-font-smoothing:antialiased;
-  }
-  h1,h2,h3,h4{font-family:'Fraunces',Georgia,serif;color:var(--navy);line-height:1.18;letter-spacing:-.01em}
-  a{color:inherit;text-decoration:none}
-  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
-  section{padding:96px 0;scroll-margin-top:78px}
-
-  /* top accent bar */
-  .topbar{height:4px;background:linear-gradient(90deg,var(--navy),var(--blue) 55%,var(--accent))}
-
-  /* NAV */
-  header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.82);
-    backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:70px}
-  .brand{font-family:'Fraunces',serif;font-weight:700;font-size:1.2rem;color:var(--navy)}
-  .brand span{color:var(--accent)}
-  .nav-links{display:flex;gap:6px}
-  .nav-links a{font-size:.92rem;font-weight:500;color:var(--ink-soft);padding:8px 14px;border-radius:8px;
-    position:relative;transition:color .2s,background .2s}
-  .nav-links a:hover{color:var(--navy);background:var(--blue-soft)}
-  .nav-links a.active{color:var(--blue);font-weight:600}
-  .nav-links a.active::after{content:"";position:absolute;left:14px;right:14px;bottom:2px;height:2px;
-    background:var(--accent);border-radius:2px}
-  .nav-cta{margin-left:8px;background:var(--navy);color:#fff;padding:9px 18px;border-radius:9px;
-    font-weight:600;font-size:.9rem;transition:transform .15s,box-shadow .2s}
-  .nav-cta:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(23,58,99,.25);color:#fff;background:var(--navy)}
-  .nav-toggle{display:none;background:none;border:0;font-size:1.6rem;color:var(--navy);cursor:pointer;line-height:1}
-
-  /* HERO — light */
-  .hero{background:
-      radial-gradient(900px 420px at 88% -8%,var(--blue-soft),transparent 60%),
-      radial-gradient(700px 380px at -5% 110%,#f3ede0,transparent 55%),
-      linear-gradient(180deg,#ffffff,var(--bg-tint));
-    padding:96px 0 92px;border-bottom:1px solid var(--line-soft)}
-  .hero .wrap{display:grid;grid-template-columns:1.45fr .85fr;gap:54px;align-items:center}
-  .eyebrow{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);
-    color:var(--blue);font-weight:600;letter-spacing:.4px;text-transform:uppercase;font-size:.74rem;
-    padding:7px 15px;border-radius:30px;box-shadow:var(--shadow-sm);margin-bottom:22px}
-  .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
-  .hero h1{font-size:3.5rem;margin-bottom:18px}
-  .hero h1 .grad{color:var(--blue)}
-  .hero p.lead{font-size:1.16rem;color:var(--ink-soft);max-width:560px;margin-bottom:28px}
-  .meta{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:.94rem;color:var(--muted);margin-bottom:34px}
-  .meta b{color:var(--ink);font-weight:600}
-  .btns{display:flex;gap:14px;flex-wrap:wrap}
-  .btn{display:inline-flex;align-items:center;gap:9px;padding:14px 28px;border-radius:11px;
-    font-weight:600;font-size:.96rem;transition:transform .15s,box-shadow .2s,background .2s,color .2s}
-  .btn-primary{background:var(--navy);color:#fff}
-  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(23,58,99,.28)}
-  .btn-outline{border:1.5px solid var(--line);background:#fff;color:var(--navy)}
-  .btn-outline:hover{transform:translateY(-2px);border-color:var(--blue);box-shadow:var(--shadow-sm)}
-
-  /* hero card */
-  .id-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:var(--shadow);text-align:center}
-  .avatar{width:118px;height:118px;border-radius:50%;margin:0 auto 16px;
-    background:linear-gradient(145deg,var(--navy),var(--blue));color:#fff;
-    font-family:'Fraunces',serif;font-weight:700;font-size:2.6rem;
-    display:flex;align-items:center;justify-content:center;box-shadow:0 12px 26px rgba(23,58,99,.28);
-    border:4px solid #fff;outline:1px solid var(--line)}
-  .id-card .name{font-family:'Fraunces',serif;font-weight:700;font-size:1.3rem;color:var(--navy)}
-  .id-card .role{font-size:.9rem;color:var(--muted);margin-bottom:18px}
-  .id-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;border-top:1px solid var(--line-soft);padding-top:18px}
-  .id-stats .s{background:var(--bg-alt);border-radius:12px;padding:12px 8px}
-  .id-stats .num{font-family:'Fraunces',serif;font-weight:700;font-size:1.5rem;color:var(--blue)}
-  .id-stats .lbl{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.4px;font-weight:600}
-
-  /* STATS STRIP */
-  .strip{background:var(--navy)}
-  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:30px;padding-bottom:30px}
-  .strip .item{text-align:center;color:#fff}
-  .strip .num{font-family:'Fraunces',serif;font-weight:700;font-size:2rem;color:#fff}
-  .strip .num em{color:var(--accent);font-style:normal}
-  .strip .lbl{font-size:.82rem;color:#bcd0e6;letter-spacing:.3px}
-
-  /* SECTION HEAD */
-  .sec-head{text-align:center;margin-bottom:56px}
-  .kicker{color:var(--blue);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.76rem}
-  .sec-head h2{font-size:2.35rem;margin-top:10px}
-  .sec-head .rule{width:58px;height:3px;background:var(--accent);margin:16px auto 0;border-radius:2px}
-
-  .alt{background:var(--bg-alt)}
-
-  /* ABOUT */
-  .about-grid{max-width:820px;margin:0 auto}
-  .about-grid p{font-size:1.08rem;color:var(--ink-soft);margin-bottom:18px}
-  .about-grid p:last-child{margin-bottom:0}
-  .hl{color:var(--navy);font-weight:600}
-
-  /* TIMELINE */
-  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:54px}
-  .col-title{font-size:1.4rem;margin-bottom:28px;display:flex;align-items:center;gap:12px}
-  .col-title::before{content:"";width:24px;height:3px;background:var(--accent);display:inline-block;border-radius:2px}
-  .timeline{position:relative;padding-left:28px}
-  .timeline::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:2px;background:var(--line)}
-  .t-item{position:relative;margin-bottom:30px}
-  .t-item:last-child{margin-bottom:0}
-  .t-item::before{content:"";position:absolute;left:-28px;top:5px;width:13px;height:13px;border-radius:50%;
-    background:#fff;border:3px solid var(--blue);box-shadow:0 0 0 4px #fff}
-  .t-item .when{font-size:.78rem;color:var(--blue);font-weight:700;text-transform:uppercase;letter-spacing:.5px}
-  .t-item h4{font-size:1.1rem;color:var(--navy);margin:5px 0 2px;font-family:'Inter',sans-serif;font-weight:700}
-  .t-item .org{font-size:.95rem;color:var(--muted);font-weight:500}
-  .t-item .detail{font-size:.93rem;margin-top:7px;color:var(--ink-soft)}
-  .pill{display:inline-block;background:var(--blue-soft);color:var(--navy);font-size:.76rem;font-weight:700;
-    padding:4px 12px;border-radius:20px;margin-top:9px}
-
-  /* CERTS */
-  .cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:22px}
-  .cert-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;
-    box-shadow:var(--shadow-sm);transition:transform .18s,box-shadow .2s,border-color .2s;position:relative;overflow:hidden}
-  .cert-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent);opacity:.85}
-  .cert-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d4deea}
-  .cert-card .issuer{font-size:.76rem;color:var(--blue);font-weight:700;text-transform:uppercase;letter-spacing:.6px}
-  .cert-card h4{font-size:1.05rem;color:var(--navy);margin:9px 0 7px;font-family:'Inter',sans-serif;font-weight:700;line-height:1.36}
-  .cert-card .date{font-size:.85rem;color:var(--muted)}
-
-  /* SKILLS */
-  .skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;max-width:940px;margin:0 auto}
-  .skill-block h3{font-size:1.22rem;margin-bottom:20px;display:flex;align-items:center;gap:12px}
-  .skill-block h3::before{content:"";width:24px;height:3px;background:var(--accent);display:inline-block;border-radius:2px}
-  .tags{display:flex;flex-wrap:wrap;gap:11px}
-  .tag{background:#fff;border:1px solid var(--line);color:var(--navy);font-weight:500;font-size:.9rem;
-    padding:10px 17px;border-radius:9px;transition:all .18s}
-  .tag:hover{background:var(--navy);color:#fff;border-color:var(--navy);transform:translateY(-2px);box-shadow:var(--shadow-sm)}
-
-  /* ACHIEVEMENTS */
-  .ach-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(282px,1fr));gap:24px}
-  .ach-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;
-    box-shadow:var(--shadow-sm);transition:transform .18s,box-shadow .2s}
-  .ach-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
-  .ach-card .ico{width:46px;height:46px;border-radius:12px;background:var(--blue-soft);display:flex;
-    align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:15px}
-  .ach-card h4{font-size:1.1rem;color:var(--navy);margin-bottom:9px;font-family:'Inter',sans-serif;font-weight:700}
-  .ach-card p{font-size:.95rem;color:var(--ink-soft)}
-
-  /* CONTACT */
-  .contact{background:
-      radial-gradient(700px 300px at 50% 0%,var(--blue-soft),transparent 60%),
-      linear-gradient(180deg,#fff,var(--bg-alt))}
-  .contact-card{max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--line);
-    border-radius:22px;padding:52px 40px;box-shadow:var(--shadow);text-align:center}
-  .contact-card .sub{color:var(--ink-soft);max-width:520px;margin:0 auto 30px;font-size:1.08rem}
-  .contact-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-
-  footer{background:var(--navy);color:#a9bdd4;text-align:center;padding:30px 0;font-size:.86rem}
-  footer b{color:#fff}
-  footer a{color:#cdddee}
-  footer a:hover{color:#fff}
-
-  .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
-  .reveal.show{opacity:1;transform:none}
-
-  @media(max-width:900px){
-    .hero .wrap{grid-template-columns:1fr;text-align:center}
-    .meta,.btns{justify-content:center}
-    .id-card{max-width:360px;margin:0 auto}
-    .two-col,.skills-grid{grid-template-columns:1fr;gap:44px}
-    .strip .wrap{grid-template-columns:1fr 1fr;gap:28px}
-    .hero h1{font-size:2.6rem}
-  }
-  @media(max-width:720px){
-    .nav-links{display:none;position:absolute;top:70px;left:0;right:0;flex-direction:column;
-      background:#fff;border-bottom:1px solid var(--line);padding:14px 24px;gap:6px;box-shadow:var(--shadow)}
-    .nav-links.open{display:flex}
-    .nav-links a{padding:11px 14px}
-    .nav-cta{margin:6px 0 0}
-    .nav-toggle{display:block}
-    section{padding:68px 0}
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%234F46E5'/><text x='50' y='69' font-size='50' font-family='Georgia,serif' font-style='italic' fill='%23fff' text-anchor='middle'>SC</text></svg>">
 </head>
 <body id="top">
-<div class="topbar"></div>
 
-<header>
+<!-- ── Ambient background layers ────────────────────────────────────── -->
+<div class="mesh" aria-hidden="true"></div>
+<div class="grid-lines" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"><i></i></div>
+
+<!-- ── Header ───────────────────────────────────────────────────────── -->
+<header id="site-header">
   <div class="wrap nav">
-    <a href="#top" class="brand">Shelvi <span>Chaddah</span></a>
-    <button class="nav-toggle" aria-label="Toggle menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
-    <nav class="nav-links" id="navlinks">
-      <a href="#about" onclick="closeNav()">About</a>
-      <a href="#education" onclick="closeNav()">Education</a>
-      <a href="#experience" onclick="closeNav()">Experience</a>
-      <a href="#certs" onclick="closeNav()">Certifications</a>
-      <a href="#skills" onclick="closeNav()">Skills</a>
-      <a href="#achievements" onclick="closeNav()">Achievements</a>
-      <a href="#contact" class="nav-cta" onclick="closeNav()">Contact</a>
+    <a href="#top" class="brand" aria-label="Shelvi Chaddah — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none">
+          <defs>
+            <linearGradient id="bm" x1="0" y1="0" x2="40" y2="40">
+              <stop offset="0" stop-color="#7C6BFF"/><stop offset="1" stop-color="#4F46E5"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="38" height="38" rx="12" fill="url(#bm)"/>
+          <path d="M14.5 25.6c1.6 1.35 3.4 2 5.4 2 2.7 0 4.4-1.2 4.4-3.05 0-1.8-1.3-2.6-4.3-3.4-3.6-.95-5.3-2.2-5.3-4.9 0-2.9 2.4-4.7 5.9-4.7 1.9 0 3.6.5 5 1.5"
+                stroke="#fff" stroke-width="1.9" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-text">Shelvi <span>Chaddah</span></span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-controls="navlinks" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="navlinks" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#certs">Certifications</a>
+      <a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact" class="nav-cta">Contact</a>
     </nav>
   </div>
 </header>
 
-<section class="hero" id="hero" style="scroll-margin-top:0">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow"><span class="dot"></span>Business Analytics &amp; Information Technology</span>
-      <h1>Shelvi <span class="grad">Chaddah</span></h1>
-      <p class="lead">A Rutgers Business School student driven by curiosity, analytics, and a steady commitment to academic excellence — building a foundation across data, finance, and technology.</p>
-      <div class="meta">
-        <span>📍 <b>Dayton, New Jersey</b></span>
-        <span>🎓 <b>B.S. BAIT · Class of 2027</b></span>
-        <span>⭐ <b>Phi Theta Kappa Honor Society</b></span>
+<section class="hero" id="hero">
+  <div class="hero-aura" aria-hidden="true"></div>
+  <svg class="hero-arc" viewBox="0 0 900 900" fill="none" aria-hidden="true" focusable="false">
+    <circle class="hero-arc-ring" cx="450" cy="450" r="380" />
+    <circle class="hero-arc-ring hero-arc-ring--2" cx="450" cy="450" r="290" />
+    <path class="hero-arc-sweep" d="M70 450a380 380 0 0 1 380-380" />
+  </svg>
+
+  <div class="wrap hero-inner">
+
+    <div class="hero-copy">
+
+      <p class="eyebrow hero-eyebrow">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        BAIT · Rutgers Business School
+      </p>
+
+      <h1 class="hero-title" aria-label="I'm Shelvi Chaddah">
+        <span class="hero-line hero-line--sm" aria-hidden="true"><span class="ch" style="--i:0">I</span><span class="ch" style="--i:1">'</span><span class="ch" style="--i:2">m</span></span>
+        <span class="hero-line" aria-hidden="true"><span class="ch" style="--i:3">S</span><span class="ch" style="--i:4">h</span><span class="ch" style="--i:5">e</span><span class="ch" style="--i:6">l</span><span class="ch" style="--i:7">v</span><span class="ch" style="--i:8">i</span></span>
+        <span class="hero-line hero-line--ital ital" aria-hidden="true"><span class="ch" style="--i:9">C</span><span class="ch" style="--i:10">h</span><span class="ch" style="--i:11">a</span><span class="ch" style="--i:12">d</span><span class="ch" style="--i:13">d</span><span class="ch" style="--i:14">a</span><span class="ch" style="--i:15">h</span></span>
+      </h1>
+
+      <p class="hero-lead">
+        I'm building a career at the intersection of data, finance and technology — driven by
+        curiosity and a commitment to careful, rigorous work.
+      </p>
+
+      <ul class="hero-meta">
+        <li class="hero-meta-item">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+            <path d="M12 21s7-5.686 7-11a7 7 0 1 0-14 0c0 5.314 7 11 7 11Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+          Dayton, New Jersey
+        </li>
+        <li class="hero-meta-dot" aria-hidden="true"></li>
+        <li class="hero-meta-item">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+            <path d="M3 8.5 12 4l9 4.5-9 4.5-9-4.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M7 11v4.5c0 1.4 2.24 2.5 5 2.5s5-1.1 5-2.5V11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          Class of 2027
+        </li>
+        <li class="hero-meta-dot" aria-hidden="true"></li>
+        <li class="hero-meta-item">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+            <path d="m12 3.6 2.45 4.96 5.48.8-3.97 3.86.94 5.45L12 16.1l-4.9 2.57.94-5.45L4.07 9.36l5.48-.8L12 3.6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+          Phi Theta Kappa
+        </li>
+      </ul>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary magnetic" href="#contact">
+          <span class="btn-label">Get in touch</span>
+          <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+            <path d="M5 12h13m0 0-5.2-5.2M18 12l-5.2 5.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a class="btn btn-ghost magnetic" href="https://www.linkedin.com/in/shelvi-chaddah-382963308/" target="_blank" rel="noopener noreferrer">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+            <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4v11H3v-11Zm6.5 0h3.83v1.5h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76v5.69h-4v-5.04c0-1.2-.02-2.75-1.75-2.75-1.75 0-2.02 1.31-2.02 2.66v5.13h-4v-11Z"/>
+          </svg>
+          <span class="btn-label">View LinkedIn</span>
+        </a>
       </div>
-      <div class="btns">
-        <a class="btn btn-primary" href="#contact">Get in touch</a>
-        <a class="btn btn-outline" href="https://www.linkedin.com/in/shelvi-chaddah-382963308/" target="_blank" rel="noopener">View LinkedIn ↗</a>
-      </div>
+
     </div>
-    <div>
-      <div class="id-card">
-        <div class="avatar">SC</div>
-        <div class="name">Shelvi Chaddah</div>
-        <div class="role">Aspiring Business Analyst</div>
-        <div class="id-stats">
-          <div class="s"><div class="num">4.0</div><div class="lbl">Rutgers GPA</div></div>
-          <div class="s"><div class="num">5+</div><div class="lbl">Certifications</div></div>
+
+    <div class="hero-visual">
+      <span class="hero-chip hero-chip--1" aria-hidden="true">Data</span>
+      <span class="hero-chip hero-chip--2" aria-hidden="true">Finance</span>
+
+      <article class="hero-panel" id="heroPanel">
+        <span class="hero-panel-light" aria-hidden="true"></span>
+
+        <div class="hero-monogram">
+          <span class="hero-monogram-ring" aria-hidden="true"></span>
+          <span class="hero-monogram-plate" aria-hidden="true">SC</span>
         </div>
-      </div>
+
+        <p class="hero-panel-name">Shelvi Chaddah</p>
+        <p class="hero-panel-role">Aspiring Business Analyst</p>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-num" data-count="4.0" data-decimals="1">4.0</span>
+            <span class="hero-stat-label">Rutgers GPA</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num" data-count="5" data-suffix="+">5+</span>
+            <span class="hero-stat-label">Certifications</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+  </div>
+
+  <div class="hero-ticker" aria-hidden="true">
+    <div class="marquee">
+      <span class="marquee-item">SQL</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Microsoft Excel</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Python</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Oracle Cloud</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">GitHub</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Financial Analysis</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Generative AI</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">SQL</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Microsoft Excel</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Python</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Oracle Cloud</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">GitHub</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Financial Analysis</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Generative AI</span><span class="marquee-sep">·</span>
+    </div>
+    <div class="marquee">
+      <span class="marquee-item">SQL</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Microsoft Excel</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Python</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Oracle Cloud</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">GitHub</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Financial Analysis</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Generative AI</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">SQL</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Microsoft Excel</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Python</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Oracle Cloud</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">GitHub</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Financial Analysis</span><span class="marquee-sep">·</span>
+      <span class="marquee-item">Generative AI</span><span class="marquee-sep">·</span>
     </div>
   </div>
 </section>
 
+<!-- ── Stats strip ──────────────────────────────────────────────────── -->
 <div class="strip">
   <div class="wrap">
-    <div class="item"><div class="num"><em>4.0</em></div><div class="lbl">Current GPA · Rutgers</div></div>
-    <div class="item"><div class="num">3.8</div><div class="lbl">Associate GPA · Middlesex</div></div>
-    <div class="item"><div class="num">5<em>+</em></div><div class="lbl">Professional certifications</div></div>
-    <div class="item"><div class="num">2027</div><div class="lbl">Expected graduation</div></div>
+    <div class="item"><div class="num accent" data-count="4.0" data-decimals="1">4.0</div><div class="lbl">Current GPA · Rutgers</div></div>
+    <div class="item"><div class="num" data-count="3.8" data-decimals="1">3.8</div><div class="lbl">Associate GPA · Middlesex</div></div>
+    <div class="item"><div class="num" data-count="5" data-suffix="+">5+</div><div class="lbl">Professional certifications</div></div>
+    <div class="item"><div class="num" data-count="2027" data-plain="true">2027</div><div class="lbl">Expected graduation</div></div>
   </div>
 </div>
 
+<!-- ── About ────────────────────────────────────────────────────────── -->
 <section class="about" id="about">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <span class="kicker">About</span>
-      <h2>A foundation built on excellence</h2>
-      <div class="rule"></div>
+      <h2>A foundation I've built on <span class="ital">excellence</span></h2>
     </div>
     <div class="about-grid reveal">
-      <p>A recent graduate of <span class="hl">Middlesex College</span> with an Associate degree in Business Administration, Shelvi is continuing her academic and professional journey at <span class="hl">Rutgers University</span>, pursuing a Bachelor of Science in Business Analytics &amp; Information Technology (BAIT).</p>
-      <p>Her induction into the <span class="hl">Phi Theta Kappa Honor Society</span> reflects a consistent commitment to academic excellence and personal growth. Alongside her studies, she works as a Warehouse Associate at Amazon, where she has sharpened her skills in efficiency, teamwork, and adaptability within a fast-paced, performance-driven environment.</p>
-      <p>Earlier, she built a solid foundation in customer service and time management as a Shift Supervisor at Dunkin'. She also holds certifications across <span class="hl">GitHub, Oracle Cloud, and Python</span> — evidence of her initiative to expand her technical skill set and stay adaptable in an increasingly digital economy. Passionate about continuous learning, she is eager to connect with professionals and explore opportunities aligned with her long-term goals.</p>
+      <p>I recently graduated from <span class="hl">Middlesex College</span> with an Associate degree in Business Administration, and I'm continuing my academic and professional journey at <span class="hl">Rutgers University</span>, where I'm pursuing a Bachelor of Science in Business Analytics &amp; Information Technology.</p>
+      <p>My induction into the <span class="hl">Phi Theta Kappa Honor Society</span> reflects the consistency I bring to my academic work. Alongside my studies, I work as a Warehouse Associate at Amazon, where I've sharpened my efficiency, teamwork, and adaptability in a fast-paced, performance-driven environment.</p>
+      <p>Earlier, I built a solid foundation in customer service and time management as a Shift Supervisor at Dunkin'. I also hold certifications across <span class="hl">GitHub, Oracle Cloud, and Python</span> — a reflection of how deliberately I've worked to expand my technical skill set and stay adaptable in an increasingly digital economy. I care about continuous learning, and I'm always glad to connect with professionals and explore opportunities that align with my long-term goals.</p>
     </div>
   </div>
 </section>
 
+<!-- ── Education & Experience ───────────────────────────────────────── -->
 <section class="alt" id="education">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <span class="kicker">Background</span>
-      <h2>Education &amp; Experience</h2>
-      <div class="rule"></div>
+      <h2>My education &amp; <span class="ital">experience</span></h2>
     </div>
     <div class="two-col">
       <div class="col reveal">
         <h3 class="col-title">Education</h3>
         <div class="timeline">
-          <div class="t-item">
+          <article class="t-item">
             <span class="when">Sep 2025 – May 2027</span>
-            <h4>B.S., Information Technology (BAIT)</h4>
+            <h4>B.S., Business Analytics &amp; Information Technology</h4>
             <div class="org">Rutgers Business School</div>
-            <div class="detail">Member of Phi Theta Kappa Honor Society.</div>
+            <div class="detail">I'm a member of the Phi Theta Kappa Honor Society.</div>
             <span class="pill">GPA 4.0</span>
-          </div>
-          <div class="t-item">
+          </article>
+          <article class="t-item">
             <span class="when">Sep 2023 – May 2025</span>
             <h4>A.S., Business Administration &amp; Management</h4>
             <div class="org">Middlesex College</div>
             <span class="pill">GPA 3.8</span>
-          </div>
-          <div class="t-item">
+          </article>
+          <article class="t-item">
             <span class="when">Graduated</span>
             <h4>High School Diploma</h4>
             <div class="org">South Brunswick High School</div>
-          </div>
+          </article>
         </div>
       </div>
-      <div class="col reveal" id="experience" style="scroll-margin-top:90px">
+
+      <div class="col reveal" id="experience">
         <h3 class="col-title">Experience</h3>
         <div class="timeline">
-          <div class="t-item">
+          <article class="t-item">
             <span class="when">Mar 2025 – Present</span>
             <h4>Warehouse Associate</h4>
-            <div class="org">Amazon · Part-time · On-site</div>
-            <div class="detail">Operating in a fast-paced, performance-driven environment — building efficiency, teamwork, and adaptability.</div>
-          </div>
-          <div class="t-item">
+            <div class="org">Amazon</div>
+            <div class="role">Part-time · On-site</div>
+            <div class="detail">I work in a fast-paced, performance-driven environment, where I've built real strength in efficiency, teamwork, and adaptability.</div>
+          </article>
+          <article class="t-item">
             <span class="when">Jul 2022 – Apr 2025</span>
             <h4>Shift Supervisor</h4>
-            <div class="org">Dunkin' · Part-time</div>
-            <div class="detail">Led shifts and developed a strong foundation in customer service, time management, and team coordination.</div>
-          </div>
+            <div class="org">Dunkin'</div>
+            <div class="role">Part-time</div>
+            <div class="detail">I led shifts and developed a strong foundation in customer service, time management, and team coordination.</div>
+          </article>
         </div>
       </div>
     </div>
   </div>
 </section>
 
+<!-- ── Certifications ───────────────────────────────────────────────── -->
 <section id="certs">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <span class="kicker">Credentials</span>
-      <h2>Licenses &amp; Certifications</h2>
-      <div class="rule"></div>
+      <h2>Licenses &amp; certifications I <span class="ital">hold</span></h2>
     </div>
     <div class="cert-grid">
-      <div class="cert-card reveal">
-        <div class="issuer">Citi · via Forage</div>
+      <article class="cert-card reveal">
+        <div class="cert-top">
+          <span class="issuer">Citi · via Forage</span>
+          <svg class="cert-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 19V9m5 10V5m5 14v-7m5 7V8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
         <h4>Markets Quantitative Analysis (MQA) Job Simulation</h4>
         <div class="date">Issued Feb 2026</div>
-      </div>
-      <div class="cert-card reveal">
-        <div class="issuer">Oracle</div>
+      </article>
+
+      <article class="cert-card reveal">
+        <div class="cert-top">
+          <span class="issuer">Oracle</span>
+          <svg class="cert-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
         <h4>OCI 2025 Certified Generative AI Professional</h4>
         <div class="date">Oracle Cloud Infrastructure</div>
-      </div>
-      <div class="cert-card reveal">
-        <div class="issuer">Oracle</div>
+      </article>
+
+      <article class="cert-card reveal">
+        <div class="cert-top">
+          <span class="issuer">Oracle</span>
+          <svg class="cert-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-7.95 5.5 5.5 0 0 1 10.7-1.2A3.9 3.9 0 0 1 17.5 18H7Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </div>
         <h4>OCI 2025 Certified AI Foundations Associate</h4>
         <div class="date">Oracle Cloud Infrastructure</div>
-      </div>
-      <div class="cert-card reveal">
-        <div class="issuer">GitHub</div>
+      </article>
+
+      <article class="cert-card reveal">
+        <div class="cert-top">
+          <span class="issuer">GitHub</span>
+          <svg class="cert-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 17-5-5 5-5m6 0 5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
         <h4>GitHub Foundations Certification</h4>
         <div class="date">Issued Nov 2024</div>
-      </div>
-      <div class="cert-card reveal">
-        <div class="issuer">HackerRank</div>
+      </article>
+
+      <article class="cert-card reveal">
+        <div class="cert-top">
+          <span class="issuer">HackerRank</span>
+          <svg class="cert-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 10.5 10 13l-2.5 2.5M12.5 15.5H16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
         <h4>Introduction to Python Certification</h4>
         <div class="date">Programming Fundamentals</div>
-      </div>
+      </article>
     </div>
   </div>
 </section>
 
+<!-- ── Skills ───────────────────────────────────────────────────────── -->
 <section class="alt" id="skills">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <span class="kicker">Capabilities</span>
-      <h2>Core Skills</h2>
-      <div class="rule"></div>
+      <h2>What I bring to the <span class="ital">table</span></h2>
     </div>
     <div class="skills-grid">
       <div class="skill-block reveal">
@@ -385,7 +351,7 @@
         </div>
       </div>
       <div class="skill-block reveal">
-        <h3>Professional &amp; Soft Skills</h3>
+        <h3>Professional &amp; Interpersonal</h3>
         <div class="tags">
           <span class="tag">Efficiency</span>
           <span class="tag">Teamwork</span>
@@ -399,78 +365,646 @@
   </div>
 </section>
 
+<!-- ── Achievements ─────────────────────────────────────────────────── -->
 <section id="achievements">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <span class="kicker">Beyond the Classroom</span>
-      <h2>Activities &amp; Achievements</h2>
-      <div class="rule"></div>
+      <h2>Activities &amp; <span class="ital">achievements</span></h2>
     </div>
     <div class="ach-grid">
-      <div class="ach-card reveal">
-        <div class="ico">🗓️</div>
+      <article class="ach-card reveal">
+        <div class="ico">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M3.5 9.5h17M8 3.5v3m8-3v3M8 13.5h4m-4 3h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
         <h4>Resume Building Workshop</h4>
-        <p>Co-organized and hosted a resume-building workshop at Middlesex College to enhance student career readiness.</p>
-      </div>
-      <div class="ach-card reveal">
-        <div class="ico">🎤</div>
+        <p>I co-organized and hosted a resume-building workshop at Middlesex College to help students strengthen their career readiness.</p>
+      </article>
+
+      <article class="ach-card reveal">
+        <div class="ico">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3m-3 0h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
         <h4>Guest Speaker Sessions</h4>
-        <p>Hosted guest speaker sessions, including a prominent project management event featuring an industry leader.</p>
-      </div>
-      <div class="ach-card reveal">
-        <div class="ico">🤝</div>
+        <p>I hosted guest speaker sessions, including a prominent project management event featuring an industry leader.</p>
+      </article>
+
+      <article class="ach-card reveal">
+        <div class="ico">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="8" cy="8.5" r="3" stroke="currentColor" stroke-width="1.5"/><circle cx="17" cy="10" r="2.4" stroke="currentColor" stroke-width="1.5"/><path d="M2.8 19c.6-3 2.7-4.6 5.2-4.6s4.6 1.6 5.2 4.6M15 14.6c2.5-.5 5 .9 5.6 4.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
         <h4>Professional Networking</h4>
-        <p>Actively engages with financial and legal experts through speaker series to broaden industry perspective.</p>
-      </div>
+        <p>I actively engage with financial and legal experts through speaker series to broaden my perspective on the industry.</p>
+      </article>
     </div>
   </div>
 </section>
 
+<!-- ── Contact ──────────────────────────────────────────────────────── -->
 <section class="contact" id="contact">
   <div class="wrap">
     <div class="contact-card reveal">
       <span class="kicker">Let's Connect</span>
-      <h2 style="font-size:2.1rem;margin-top:10px">Open to opportunities</h2>
-      <div class="rule" style="margin:16px auto 26px"></div>
-      <p class="sub">Interested in internships and roles in business analytics, finance, and information technology. Let's start a conversation.</p>
+      <h2>I'm open to <span class="ital">opportunities</span></h2>
+      <p class="sub">I'm looking for internships and roles in business analytics, finance, and information technology. If you think we should talk, I'd love to hear from you.</p>
       <div class="contact-btns">
-        <a class="btn btn-primary" href="mailto:shelvichaddah3520@gmail.com">✉️ Email me</a>
-        <a class="btn btn-outline" href="https://www.linkedin.com/in/shelvi-chaddah-382963308/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn-primary magnetic" href="mailto:shelvichaddah3520@gmail.com">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.6"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="btn-label">Email me</span>
+        </a>
+        <a class="btn btn-ghost magnetic" href="https://www.linkedin.com/in/shelvi-chaddah-382963308/" target="_blank" rel="noopener noreferrer">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4v11H3v-11Zm6.5 0h3.83v1.5h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76v5.69h-4v-5.04c0-1.2-.02-2.75-1.75-2.75-1.75 0-2.02 1.31-2.02 2.66v5.13h-4v-11Z"/></svg>
+          <span class="btn-label">LinkedIn</span>
+        </a>
       </div>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="wrap">© 2026 <b>Shelvi Chaddah</b> · Dayton, New Jersey · <a href="https://www.linkedin.com/in/shelvi-chaddah-382963308/" target="_blank" rel="noopener">LinkedIn</a></div>
+  <div class="wrap foot">
+    <span>© 2026 <b>Shelvi Chaddah</b></span>
+    <span class="sep" aria-hidden="true"></span>
+    <span>Dayton, New Jersey</span>
+    <span class="sep" aria-hidden="true"></span>
+    <a href="https://www.linkedin.com/in/shelvi-chaddah-382963308/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  </div>
 </footer>
 
 <script>
-  function closeNav(){document.getElementById('navlinks').classList.remove('open')}
+(() => {
+  'use strict';
+  const motionQuery = matchMedia('(prefers-reduced-motion: reduce)');
+  const reduced = motionQuery.matches;
 
-  /* scroll reveal */
-  const io=new IntersectionObserver((entries)=>{
-    entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}})
-  },{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  /* If the OS setting is flipped mid-session, reload the behaviour layer so the
+     JS-driven effects agree with the CSS, which updates on its own. */
+  if (typeof motionQuery.addEventListener === 'function') {
+    motionQuery.addEventListener('change', function () { location.reload(); });
+  }
 
-  /* scrollspy — highlight active nav link */
-  const navMap={};
-  document.querySelectorAll('.nav-links a').forEach(a=>{
-    const id=a.getAttribute('href').slice(1);
-    if(id) navMap[id]=a;
-  });
-  const spyIds=['about','education','experience','certs','skills','achievements','contact'];
-  const spy=new IntersectionObserver((entries)=>{
-    entries.forEach(e=>{
-      if(e.isIntersecting){
-        document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));
-        const link=navMap[e.target.id];
-        if(link && !link.classList.contains('nav-cta')) link.classList.add('active');
-      }
+  /* ==========================================================================
+     HERO — SPLIT-SCREEN KINETIC TYPE (behaviour)
+     Bare statements: inlined inside an existing IIFE.
+     `reduced` is already declared in the enclosing scope.
+     ========================================================================== */
+  
+  const heroEl = document.querySelector('.hero');
+  
+  /* --------------------------------------------------------------------------
+     Pointer effects — 3D tilt (--rx/--ry) and the travelling light source
+     (--gx/--gy) on the floating panel. Fine pointers only, motion-safe only.
+     -------------------------------------------------------------------------- */
+  if (heroEl && !reduced && matchMedia('(pointer: fine)').matches && window.innerWidth > 980) {
+    const heroPanel = heroEl.querySelector('.hero-panel');
+    const heroVisual = heroEl.querySelector('.hero-visual');
+  
+    if (heroPanel && heroVisual) {
+      const heroTilt = { rx: 0, ry: 0, gx: 50, gy: 50 };
+      const heroCur = { rx: 0, ry: 0, gx: 50, gy: 50 };
+      let heroRaf = 0;
+      let heroActive = false;
+  
+      const heroMaxTilt = 7;
+  
+      const heroRender = function () {
+        heroCur.rx += (heroTilt.rx - heroCur.rx) * 0.12;
+        heroCur.ry += (heroTilt.ry - heroCur.ry) * 0.12;
+        heroCur.gx += (heroTilt.gx - heroCur.gx) * 0.14;
+        heroCur.gy += (heroTilt.gy - heroCur.gy) * 0.14;
+  
+        heroPanel.style.setProperty('--rx', heroCur.rx.toFixed(3) + 'deg');
+        heroPanel.style.setProperty('--ry', heroCur.ry.toFixed(3) + 'deg');
+        heroPanel.style.setProperty('--gx', heroCur.gx.toFixed(2) + '%');
+        heroPanel.style.setProperty('--gy', heroCur.gy.toFixed(2) + '%');
+  
+        const settled =
+          Math.abs(heroTilt.rx - heroCur.rx) < 0.01 &&
+          Math.abs(heroTilt.ry - heroCur.ry) < 0.01 &&
+          Math.abs(heroTilt.gx - heroCur.gx) < 0.05 &&
+          Math.abs(heroTilt.gy - heroCur.gy) < 0.05;
+  
+        if (settled && !heroActive) {
+          heroRaf = 0;
+          return;
+        }
+        heroRaf = requestAnimationFrame(heroRender);
+      };
+  
+      const heroKick = function () {
+        if (!heroRaf) heroRaf = requestAnimationFrame(heroRender);
+      };
+  
+      const heroMove = function (e) {
+        const r = heroPanel.getBoundingClientRect();
+        if (!r.width || !r.height) return;
+        const px = (e.clientX - r.left) / r.width;
+        const py = (e.clientY - r.top) / r.height;
+        heroTilt.ry = (px - 0.5) * 2 * heroMaxTilt;
+        heroTilt.rx = (0.5 - py) * 2 * heroMaxTilt;
+        heroTilt.gx = Math.max(-20, Math.min(120, px * 100));
+        heroTilt.gy = Math.max(-20, Math.min(120, py * 100));
+        heroKick();
+      };
+  
+      heroVisual.addEventListener('pointerenter', function () {
+        heroActive = true;
+        heroPanel.classList.add('is-tilting');
+        heroKick();
+      });
+  
+      heroVisual.addEventListener('pointermove', heroMove);
+  
+      heroVisual.addEventListener('pointerleave', function () {
+        heroActive = false;
+        heroPanel.classList.remove('is-tilting');
+        heroTilt.rx = 0;
+        heroTilt.ry = 0;
+        heroTilt.gx = 50;
+        heroTilt.gy = 50;
+        heroKick();
+      });
+  
+      /* Keyboard / focus users get the panel flat and lit centrally. */
+      heroPanel.addEventListener('focusin', function () {
+        heroActive = false;
+        heroTilt.rx = 0;
+        heroTilt.ry = 0;
+        heroKick();
+      });
+    }
+  }
+  
+  /* --------------------------------------------------------------------------
+     JS parallax fallback — only when the browser lacks scroll-driven
+     animations (animation-timeline: view()). CSS handles it everywhere else.
+     -------------------------------------------------------------------------- */
+  if (
+    heroEl &&
+    !reduced &&
+    !(window.CSS && CSS.supports && CSS.supports('animation-timeline', 'view()'))
+  ) {
+    const heroParaPanel = heroEl.querySelector('.hero-visual');
+    const heroParaTitle = heroEl.querySelector('.hero-title');
+    let heroParaRaf = 0;
+  
+    const heroParallax = function () {
+      heroParaRaf = 0;
+      const y = window.scrollY || window.pageYOffset || 0;
+      const h = window.innerHeight || 1;
+      if (y > h * 1.4) return;
+      const t = y / h;
+      if (heroParaPanel) heroParaPanel.style.setProperty('--py', (t * -70).toFixed(2) + 'px');
+      if (heroParaTitle) heroParaTitle.style.setProperty('--py', (t * 34).toFixed(2) + 'px');
+    };
+  
+    window.addEventListener(
+      'scroll',
+      function () {
+        if (!heroParaRaf) heroParaRaf = requestAnimationFrame(heroParallax);
+      },
+      { passive: true }
+    );
+  
+    heroParallax();
+  }
+
+  /* ==========================================================================
+     MOTION — SITE-WIDE BEHAVIOUR (reveals, counters, scrollspy, nav, pointer)
+     Bare statements: inlined inside an existing IIFE.
+     `reduced` is already declared in the enclosing scope and is used, never
+     redeclared. Every lookup is null-checked; a missing node is a no-op.
+     ========================================================================== */
+  
+  /* --------------------------------------------------------------------------
+     0. Shared helpers + capability flags
+     -------------------------------------------------------------------------- */
+  
+  const moAll = function (sel, root) {
+    return Array.prototype.slice.call((root || document).querySelectorAll(sel));
+  };
+  
+  const moFinePointer = window.matchMedia ? matchMedia('(pointer: fine)').matches : false;
+  const moHoverPointer = window.matchMedia ? matchMedia('(hover: hover)').matches : false;
+  const moHasIO = typeof window.IntersectionObserver === 'function';
+  
+  /* --------------------------------------------------------------------------
+     1. Stagger indices
+     Writes --stagger-i on grid children and --child-i on the small items that
+     cascade inside a revealed block. The CSS carries identical :nth-child
+     fallbacks, so this only re-states what is already true — it exists so the
+     stagger keeps working if the markup order ever changes.
+     -------------------------------------------------------------------------- */
+  
+  moAll('.cert-grid, .ach-grid, .skills-grid, .two-col').forEach(function (grid) {
+    Array.prototype.forEach.call(grid.children, function (child, i) {
+      child.style.setProperty('--stagger-i', String(i));
     });
-  },{rootMargin:'-45% 0px -50% 0px',threshold:0});
-  spyIds.forEach(id=>{const el=document.getElementById(id); if(el) spy.observe(el);});
+  });
+  
+  moAll('.timeline').forEach(function (rail) {
+    moAll('.t-item', rail).forEach(function (item, i) {
+      item.style.setProperty('--child-i', String(i));
+    });
+  });
+  
+  moAll('.tags').forEach(function (group) {
+    moAll('.tag', group).forEach(function (tag, i) {
+      tag.style.setProperty('--child-i', String(i));
+    });
+  });
+  
+  moAll('.cert-card, .ach-card').forEach(function (card) {
+    Array.prototype.forEach.call(card.children, function (child, i) {
+      child.style.setProperty('--child-i', String(i));
+    });
+  });
+  
+  /* --------------------------------------------------------------------------
+     2. Reveal on enter
+     One observer, one shot per element, unobserved immediately after firing.
+     Micro-reveals of the contents are pure CSS off the parent's .show class.
+     -------------------------------------------------------------------------- */
+  
+  const moReveals = moAll('.reveal');
+  
+  if (moReveals.length) {
+    if (!moHasIO) {
+      moReveals.forEach(function (el) { el.classList.add('show'); });
+    } else {
+      const moRevealIO = new IntersectionObserver(
+        function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('show');
+            obs.unobserve(entry.target);
+          });
+        },
+        { rootMargin: '0px 0px -10% 0px', threshold: 0.08 }
+      );
+  
+      moReveals.forEach(function (el) { moRevealIO.observe(el); });
+  
+      /* Anything already above the fold at load should not wait for a scroll. */
+      requestAnimationFrame(function () {
+        moReveals.forEach(function (el) {
+          const r = el.getBoundingClientRect();
+          if (r.top < (window.innerHeight || 0) * 0.9 && r.bottom > 0) {
+            el.classList.add('show');
+            moRevealIO.unobserve(el);
+          }
+        });
+      });
+    }
+  }
+  
+  /* --------------------------------------------------------------------------
+     3. Counters
+     data-count (target) · data-decimals · data-suffix · data-plain
+     Cubic ease-out, one run per element, snapped instantly when `reduced`.
+     -------------------------------------------------------------------------- */
+  
+  const moFormatNum = function (value, decimals, plain, suffix) {
+    let text = value.toFixed(decimals);
+    if (!plain) {
+      const parts = text.split('.');
+      parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+      text = parts.join('.');
+    }
+    return text + suffix;
+  };
+  
+  const moRunCount = function (el) {
+    const target = parseFloat(el.getAttribute('data-count'));
+    if (!isFinite(target)) return;
+  
+    const decRaw = parseInt(el.getAttribute('data-decimals') || '0', 10);
+    const decimals = isFinite(decRaw) && decRaw > 0 ? decRaw : 0;
+    const suffix = el.getAttribute('data-suffix') || '';
+    const plain = el.getAttribute('data-plain') === 'true';
+    const final = moFormatNum(target, decimals, plain, suffix);
+  
+    if (reduced) {
+      el.textContent = final;
+      return;
+    }
+  
+    const duration = 1500;
+    let started = 0;
+  
+    const step = function (now) {
+      if (!started) started = now;
+      const t = Math.min(1, (now - started) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      if (t < 1) {
+        el.textContent = moFormatNum(target * eased, decimals, plain, suffix);
+        requestAnimationFrame(step);
+      } else {
+        el.textContent = final;
+      }
+    };
+  
+    requestAnimationFrame(step);
+  };
+  
+  const moCounters = moAll('[data-count]');
+  
+  if (moCounters.length) {
+    if (!moHasIO) {
+      moCounters.forEach(moRunCount);
+    } else {
+      const moCountIO = new IntersectionObserver(
+        function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            obs.unobserve(entry.target);
+            moRunCount(entry.target);
+          });
+        },
+        { rootMargin: '0px 0px -8% 0px', threshold: 0.4 }
+      );
+  
+      moCounters.forEach(function (el) { moCountIO.observe(el); });
+    }
+  }
+  
+  /* --------------------------------------------------------------------------
+     4. Scroll driver — header state, progress bar, scrollspy
+     A single rAF-throttled passive listener. All layout reads happen before
+     any write so the frame never thrashes.
+     -------------------------------------------------------------------------- */
+  
+  const moHeaderEl = document.getElementById('site-header');
+  const moProgressBar = document.querySelector('.scroll-progress i');
+  const moNav = document.getElementById('navlinks');
+  const moNavToggle = document.getElementById('navToggle');
+  
+  const moSpyTargets = [];
+  
+  ['about', 'education', 'certs', 'skills', 'achievements', 'contact'].forEach(function (id) {
+    const section = document.getElementById(id);
+    const link = moNav ? moNav.querySelector('a[href="#' + id + '"]') : null;
+    if (section && link) moSpyTargets.push({ el: section, link: link });
+  });
+  
+  let moScrollRaf = 0;
+  let moActiveLink = null;
+  let moHeaderOn = false;
+  
+  const moScrollTick = function () {
+    moScrollRaf = 0;
+  
+    /* ---- reads ---- */
+    const y = window.scrollY || window.pageYOffset || 0;
+    const vh = window.innerHeight || 1;
+    const doc = document.documentElement;
+    const scrollable = (doc ? doc.scrollHeight : 0) - vh;
+    const line = y + vh * 0.34;
+  
+    let nextLink = moActiveLink;
+  
+    if (moSpyTargets.length) {
+      let found = null;
+      for (let i = 0; i < moSpyTargets.length; i++) {
+        const rect = moSpyTargets[i].el.getBoundingClientRect();
+        const top = rect.top + y;
+        const bottom = top + rect.height;
+        if (top <= line && bottom > line) found = moSpyTargets[i];
+      }
+      if (scrollable > 0 && y >= scrollable - 4) found = moSpyTargets[moSpyTargets.length - 1];
+      if (found) nextLink = found.link;
+      if (y < vh * 0.25) nextLink = null;
+    }
+  
+    /* ---- writes ---- */
+    const wantHeader = y > 24;
+    if (moHeaderEl && wantHeader !== moHeaderOn) {
+      moHeaderOn = wantHeader;
+      moHeaderEl.classList.toggle('scrolled', wantHeader);
+    }
+  
+    if (moProgressBar) {
+      const p = scrollable > 0 ? Math.min(1, Math.max(0, y / scrollable)) : 0;
+      moProgressBar.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+    }
+  
+    if (nextLink !== moActiveLink) {
+      if (moActiveLink) moActiveLink.classList.remove('active');
+      if (nextLink) nextLink.classList.add('active');
+      moActiveLink = nextLink;
+    }
+  };
+  
+  const moRequestScroll = function () {
+    if (!moScrollRaf) moScrollRaf = requestAnimationFrame(moScrollTick);
+  };
+  
+  window.addEventListener('scroll', moRequestScroll, { passive: true });
+  window.addEventListener('resize', moRequestScroll, { passive: true });
+  moScrollTick();
+  
+  /* --------------------------------------------------------------------------
+     5. Mobile drawer
+     Class `open` on both the toggle and the nav, aria-expanded kept in sync,
+     closed by link click, Escape and any click outside the header.
+     -------------------------------------------------------------------------- */
+  
+  if (moNav && moNavToggle) {
+    const moSetDrawer = function (open) {
+      moNav.classList.toggle('open', open);
+      moNavToggle.classList.toggle('open', open);
+      moNavToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+  
+    moSetDrawer(false);
+  
+    moNavToggle.addEventListener('click', function (e) {
+      e.stopPropagation();
+      moSetDrawer(!moNav.classList.contains('open'));
+    });
+  
+    moNav.addEventListener('click', function (e) {
+      if (e.target && e.target.closest && e.target.closest('a')) moSetDrawer(false);
+    });
+  
+    document.addEventListener('click', function (e) {
+      if (!moNav.classList.contains('open')) return;
+      const t = e.target;
+      if (t && t.nodeType === 1 && (moNav.contains(t) || moNavToggle.contains(t))) return;
+      moSetDrawer(false);
+    });
+  
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape' && e.keyCode !== 27) return;
+      if (!moNav.classList.contains('open')) return;
+      moSetDrawer(false);
+      moNavToggle.focus();
+    });
+  
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 1024 && moNav.classList.contains('open')) moSetDrawer(false);
+    }, { passive: true });
+  }
+  
+  /* --------------------------------------------------------------------------
+     6. Magnetic buttons
+     Sets --mx / --my; the button CSS already consumes them in its transform.
+     The bounding box is cached on enter so pointermove never reads layout.
+     -------------------------------------------------------------------------- */
+  
+  if (!reduced && moFinePointer) {
+    const moPull = 7;
+  
+    moAll('.magnetic').forEach(function (el) {
+      let box = null;
+  
+      const reset = function () {
+        box = null;
+        el.style.setProperty('--mx', '0px');
+        el.style.setProperty('--my', '0px');
+      };
+  
+      el.addEventListener('pointerenter', function () {
+        box = el.getBoundingClientRect();
+      });
+  
+      el.addEventListener('pointermove', function (e) {
+        if (!box) box = el.getBoundingClientRect();
+        if (!box.width || !box.height) return;
+        const dx = (e.clientX - (box.left + box.width / 2)) / (box.width / 2);
+        const dy = (e.clientY - (box.top + box.height / 2)) / (box.height / 2);
+        el.style.setProperty('--mx', (Math.max(-1, Math.min(1, dx)) * moPull).toFixed(2) + 'px');
+        el.style.setProperty('--my', (Math.max(-1, Math.min(1, dy)) * moPull).toFixed(2) + 'px');
+      });
+  
+      el.addEventListener('pointerleave', reset);
+      el.addEventListener('pointercancel', reset);
+      el.addEventListener('blur', reset);
+    });
+  }
+  
+  /* --------------------------------------------------------------------------
+     7. Tag ripple
+     Delegated per .tags group: feeds --tx / --ty to the pill's glow pseudo.
+     Rect is cached per hovered tag, so moving inside a tag costs no layout.
+     -------------------------------------------------------------------------- */
+  
+  if (!reduced && moFinePointer) {
+    moAll('.tags').forEach(function (group) {
+      let hot = null;
+      let hotBox = null;
+  
+      group.addEventListener('pointermove', function (e) {
+        const tag = e.target && e.target.closest ? e.target.closest('.tag') : null;
+        if (!tag) { hot = null; hotBox = null; return; }
+        if (tag !== hot) {
+          hot = tag;
+          hotBox = tag.getBoundingClientRect();
+        }
+        if (!hotBox || !hotBox.width || !hotBox.height) return;
+        const px = ((e.clientX - hotBox.left) / hotBox.width) * 100;
+        const py = ((e.clientY - hotBox.top) / hotBox.height) * 100;
+        tag.style.setProperty('--tx', px.toFixed(1) + '%');
+        tag.style.setProperty('--ty', py.toFixed(1) + '%');
+      }, { passive: true });
+  
+      group.addEventListener('pointerleave', function () {
+        hot = null;
+        hotBox = null;
+      }, { passive: true });
+    });
+  }
+  
+  /* --------------------------------------------------------------------------
+     8. Cursor ring
+     An ambient hairline ring that trails the pointer. The native cursor is
+     deliberately left visible, so selection, focus and hit-testing are all
+     unaffected; the ring is inert (pointer-events: none) and never created on
+     touch/coarse pointers or when motion is reduced.
+     -------------------------------------------------------------------------- */
+  
+  if (!reduced && moFinePointer && moHoverPointer && document.body) {
+    const moRing = document.createElement('div');
+    moRing.className = 'cursor-ring';
+    moRing.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(moRing);
+  
+    const moHotSel = 'a, button, [role="button"], input, textarea, select, summary, .tag, .cert-card, .ach-card, .t-item, .strip .item';
+  
+    let moRingX = -120;
+    let moRingY = -120;
+    let moRingTX = -120;
+    let moRingTY = -120;
+    let moRingRaf = 0;
+    let moRingSeen = false;
+    let moRingLastTarget = null;
+  
+    const moRingRender = function () {
+      moRingRaf = 0;
+      moRingX += (moRingTX - moRingX) * 0.2;
+      moRingY += (moRingTY - moRingY) * 0.2;
+      moRing.style.setProperty('--cx', moRingX.toFixed(2) + 'px');
+      moRing.style.setProperty('--cy', moRingY.toFixed(2) + 'px');
+  
+      if (Math.abs(moRingTX - moRingX) > 0.15 || Math.abs(moRingTY - moRingY) > 0.15) {
+        moRingRaf = requestAnimationFrame(moRingRender);
+      }
+    };
+  
+    const moRingKick = function () {
+      if (!moRingRaf) moRingRaf = requestAnimationFrame(moRingRender);
+    };
+  
+    document.addEventListener('pointermove', function (e) {
+      if (e.pointerType && e.pointerType !== 'mouse') return;
+  
+      moRingTX = e.clientX;
+      moRingTY = e.clientY;
+  
+      if (!moRingSeen) {
+        moRingSeen = true;
+        moRingX = moRingTX;
+        moRingY = moRingTY;
+        moRing.classList.add('is-on');
+      }
+  
+      if (e.target !== moRingLastTarget) {
+        moRingLastTarget = e.target;
+        const hot = e.target && e.target.closest ? e.target.closest(moHotSel) : null;
+        moRing.classList.toggle('is-hot', !!hot);
+      }
+  
+      moRingKick();
+    }, { passive: true });
+  
+    document.addEventListener('pointerdown', function () {
+      moRing.classList.add('is-down');
+    }, { passive: true });
+  
+    document.addEventListener('pointerup', function () {
+      moRing.classList.remove('is-down');
+    }, { passive: true });
+  
+    if (document.documentElement) {
+      document.documentElement.addEventListener('pointerleave', function () {
+        moRing.classList.remove('is-on');
+      }, { passive: true });
+  
+      document.documentElement.addEventListener('pointerenter', function () {
+        if (moRingSeen) moRing.classList.add('is-on');
+      }, { passive: true });
+    }
+  
+    window.addEventListener('blur', function () {
+      moRing.classList.remove('is-on', 'is-down', 'is-hot');
+    });
+  
+    window.addEventListener('focus', function () {
+      if (moRingSeen) moRing.classList.add('is-on');
+    });
+  }
+
+})();
 </script>
 </body>
 </html>
